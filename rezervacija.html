@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Резервация – Batak Bay Village, Батак</title>
+<meta name="description" content="Изберете къща и дати и изпратете запитване за резервация на брега на язовир Батак.">
+<link rel="canonical" href="https://UPISATI-DOMEN/rezervacija.html">
+<link rel="alternate" hreflang="bg" href="https://UPISATI-DOMEN/rezervacija.html">
+<link rel="alternate" hreflang="en" href="https://UPISATI-DOMEN/rezervacija.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://UPISATI-DOMEN/rezervacija.html">
+<meta name="theme-color" content="#26392F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Batak Bay Village">
+<meta property="og:title" content="Резервация – Batak Bay Village, Батак">
+<meta property="og:description" content="Изберете къща и дати и изпратете запитване за резервация на брега на язовир Батак.">
+<meta property="og:url" content="https://UPISATI-DOMEN/rezervacija.html">
+<meta property="og:image" content="https://UPISATI-DOMEN/img/jezero_zalazak_pogled_01.webp">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="./support.js"></script>
+</head>
+<body>
+<noscript><h1>Къщи на брега на язовир Батак</h1><p>Две вили и три бунгала за 15–20 гости. Наемете една къща или цялото селище. Тел.: +359 87 887 0899. Рабаджи дере, 4580 Батак, България.</p><p><a href="index.html">Начало</a> · <a href="kushti.html">Къщите</a> · <a href="selishte.html">Цялото селище</a> · <a href="rezervacija.html">Резервация</a> · <a href="naokolo.html">Наоколо</a> · <a href="kontakt.html">Контакти</a></p></noscript>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Ysabeau+Office:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#EEF0EE;color:#151B1D;-webkit-font-smoothing:antialiased}
+a{color:#34505F}a:hover{color:#9A5A2E}
+:focus-visible{outline:2px solid #9A5A2E;outline-offset:3px}
+@keyframes bbImg{from{transform:scale(1.12);filter:brightness(.7)}to{transform:scale(1);filter:brightness(1.06) saturate(1.05)}}
+@keyframes bbL{from{transform:translateX(-60px)}to{transform:none}}
+@keyframes bbR{from{transform:translateX(60px)}to{transform:none}}
+@keyframes bbT{from{transform:translateY(-40px)}to{transform:none}}
+@keyframes bbRise{from{transform:translateY(110%)}to{transform:none}}
+@keyframes bbFade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes bbDraw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+@keyframes bbGrow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes bbWave{from{transform:translateX(0)}to{transform:translateX(-30px)}}
+@media (prefers-reduced-motion: reduce){*{animation-duration:.2s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.2s!important}}
+</style>
+</helmet>
+<div style="{{ rootSt }}">
+
+<header style="{{ navSt }}">
+  <a href="#" aria-label="Batak Bay Village" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit">
+    <svg viewBox="0 0 80 80" width="28" height="28" aria-hidden="true" style="fill:#9A5A2E;flex:none"><path d="M0 0H80V12H68C50 14 30 24 21 42C15 54 13 66 13 80H0Z"></path></svg>
+    <span style="font-family:'Alegreya',serif;font-weight:700;font-size:20px;letter-spacing:.01em;white-space:nowrap">Batak Bay Village</span>
+  </a>
+  <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}">
+    <nav aria-label="Main" style="display:flex;gap:28px">
+      <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="4">
+        <a href="{{ n.href }}" style="{{ n.st }}">{{ n.label }}</a>
+      </sc-for>
+    </nav>
+  </sc-if>
+  <div style="display:flex;align-items:center;gap:14px">
+    <div role="group" aria-label="Language" style="display:flex;gap:2px;font-size:14px;font-weight:600">
+      <button onClick="{{ setBg }}" aria-pressed="{{ isBg }}" style="{{ bgBtnSt }}">BG</button>
+      <button onClick="{{ setEn }}" aria-pressed="{{ isEn }}" style="{{ enBtnSt }}">EN</button>
+    </div>
+    <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}">
+      <a href="#rezervacija" style="display:inline-flex;align-items:center;background:#9A5A2E;color:#FFFFFF;padding:10px 18px;border-radius:4px;font-weight:600;font-size:15px;text-decoration:none;min-height:44px" style-hover="background:#7F4824;color:#FFFFFF">{{ t.book }}</a>
+    </sc-if>
+    <sc-if value="{{ mobile }}" hint-placeholder-val="{{ false }}">
+      <button onClick="{{ toggleMenu }}" aria-label="{{ t.menu }}" aria-expanded="{{ menu }}" style="width:44px;height:44px;border:none;background:transparent;color:inherit;font-size:26px;cursor:pointer;display:flex;align-items:center;justify-content:center"><i class="{{ menuIcon }}"></i></button>
+    </sc-if>
+  </div>
+</header>
+
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;inset:72px 0 0 0;z-index:49;background:#26392F;color:#EEF0EE;display:flex;flex-direction:column;justify-content:space-between;padding:32px 24px 40px">
+    <nav style="display:flex;flex-direction:column;gap:6px">
+      <sc-for list="{{ menuItems }}" as="n" hint-placeholder-count="5">
+        <a href="{{ n.href }}" style="{{ n.st }}">{{ n.label }}</a>
+      </sc-for>
+    </nav>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+      <sc-for list="{{ contacts }}" as="c" hint-placeholder-count="3">
+        <a href="{{ c.href }}" style="display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 4px;border:1px solid rgba(238,240,238,.3);border-radius:4px;color:#EEF0EE;text-decoration:none;font-size:14px;font-weight:600"><i class="{{ c.icon }}" style="font-size:22px"></i>{{ c.label }}</a>
+      </sc-for>
+    </div>
+  </div>
+</sc-if>
+
+<main>
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+
+  <section data-screen-label="01 Hero" style="position:relative;height:100svh;min-height:560px;overflow:hidden;background:#151B1D">
+    <div style="{{ heroPhotoSt }}">
+      <img src="img/jezero_zalazak_pogled_01.webp" alt="{{ t.heroAlt }}" fetchpriority="high" style="width:100%;height:100%;object-fit:cover;object-position:25% 50%;display:block;animation:bbImg 1.6s cubic-bezier(.2,.7,.2,1) both">
+    </div>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,27,29,.35) 0%,rgba(21,27,29,0) 22%,rgba(21,27,29,0) 48%,rgba(21,27,29,.75) 100%)"></div>
+    <sc-if value="{{ showFrame }}" hint-placeholder-val="{{ true }}">
+      <div aria-hidden="true" style="{{ frameSt }}">
+        <div style="position:absolute;top:0;left:0;right:0;height:clamp(56px,10vh,104px);background:#26392F;animation:bbT .9s cubic-bezier(.2,.7,.2,1) both"></div>
+        <div style="position:absolute;top:0;bottom:0;left:0;width:clamp(18px,3.6vw,52px);background:#26392F;animation:bbL .9s cubic-bezier(.2,.7,.2,1) both"></div>
+        <div style="position:absolute;top:0;bottom:0;right:0;width:clamp(18px,3.6vw,52px);background:#26392F;animation:bbR .9s cubic-bezier(.2,.7,.2,1) both"></div>
+        <div style="position:absolute;top:clamp(55px,10vh,103px);left:clamp(17px,3.6vw,51px);width:clamp(64px,10vw,150px);animation:bbL .9s cubic-bezier(.2,.7,.2,1) both">
+          <svg viewBox="0 0 80 80" style="display:block;width:100%;fill:#26392F"><path d="M0 0H80V12H68C50 14 30 24 21 42C15 54 13 66 13 80H0Z"></path></svg>
+        </div>
+        <div style="position:absolute;top:clamp(55px,10vh,103px);right:clamp(17px,3.6vw,51px);width:clamp(64px,10vw,150px);animation:bbR .9s cubic-bezier(.2,.7,.2,1) both">
+          <svg viewBox="0 0 80 80" style="display:block;width:100%;fill:#26392F;transform:scaleX(-1)"><path d="M0 0H80V12H68C50 14 30 24 21 42C15 54 13 66 13 80H0Z"></path></svg>
+        </div>
+      </div>
+    </sc-if>
+    <div style="position:absolute;left:clamp(36px,8vw,120px);right:clamp(36px,8vw,120px);bottom:clamp(72px,11vh,120px);max-width:760px;color:#FFFFFF">
+      <h1 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(38px,6.2vw,80px);line-height:1.02;margin:0 0 20px;letter-spacing:-.01em">
+        <sc-for list="{{ heroLines }}" as="l" hint-placeholder-count="2">
+          <span style="display:block;overflow:hidden;padding-bottom:.06em"><span style="{{ l.st }}">{{ l.text }}</span></span>
+        </sc-for>
+      </h1>
+      <p style="font-size:clamp(17px,1.6vw,20px);line-height:1.5;margin:0 0 28px;max-width:520px;animation:bbFade .8s cubic-bezier(.2,.7,.2,1) .9s both">{{ t.heroSub }}</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;animation:bbFade .8s cubic-bezier(.2,.7,.2,1) 1.05s both">
+        <a href="#rezervacija" style="display:inline-flex;align-items:center;gap:10px;background:#9A5A2E;color:#FFFFFF;padding:14px 22px;border-radius:4px;font-weight:600;font-size:16px;text-decoration:none;min-height:48px" style-hover="background:#7F4824;color:#FFFFFF">{{ t.heroCta }} <i class="ph-light ph-arrow-right"></i></a>
+        <a href="#home/plan" style="color:#FFFFFF;font-weight:600;text-decoration:underline;text-underline-offset:5px">{{ t.heroLink }}</a>
+      </div>
+    </div>
+    <p style="position:absolute;right:clamp(36px,7vw,96px);bottom:24px;margin:0;color:#EEF0EE;font-size:14px;font-variant-numeric:tabular-nums">{{ t.heroMeta }}</p>
+  </section>
+
+  <section id="plan" data-screen-label="02 Plan" style="max-width:1240px;margin:0 auto;padding:clamp(88px,11vw,160px) clamp(20px,4vw,40px)">
+    <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(32px,4.4vw,52px);line-height:1.08;color:#34505F;margin:0 0 12px">{{ t.planH }}</h2>
+    <div style="{{ planGridSt }}">
+      <div>
+        <p style="font-size:18px;line-height:1.5;margin:0 0 32px;max-width:460px">{{ t.planP }}</p>
+        <ol style="list-style:none;margin:0;padding:0;border-top:1px solid rgba(52,80,95,.2)">
+          <sc-for list="{{ tabs }}" as="tb" hint-placeholder-count="5">
+            <li style="border-bottom:1px solid rgba(52,80,95,.2)">
+              <button aria-pressed="{{ tb.on }}" onMouseEnter="{{ tb.pick }}" onFocus="{{ tb.pick }}" onClick="{{ tb.pick }}" style="{{ tb.st }}">
+                <span style="font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;color:#34505F;width:28px;flex:none">{{ tb.num }}</span>
+                <span style="flex:1;font-family:'Alegreya',serif;font-weight:700;font-size:clamp(26px,3vw,38px);line-height:1.1">{{ tb.name }}</span>
+                <span style="font-size:15px;font-variant-numeric:tabular-nums;color:#34505F;white-space:nowrap">{{ tb.guests }}</span>
+              </button>
+            </li>
+          </sc-for>
+        </ol>
+      </div>
+      <aside aria-live="polite" style="position:sticky;top:96px">
+        <img src="{{ act.img }}" alt="{{ act.name }}" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:40% 40% 0 0 / 12% 12% 0 0;filter:brightness(1.06) saturate(1.05)">
+        <h3 style="font-family:'Alegreya',serif;font-weight:700;font-size:30px;color:#34505F;margin:24px 0 12px">{{ act.name }}</h3>
+        <div style="display:flex;gap:28px;margin-bottom:14px">
+          <sc-for list="{{ act.facts }}" as="f" hint-placeholder-count="3">
+            <div><div style="font-size:28px;font-weight:600;font-variant-numeric:tabular-nums">{{ f.n }}</div><div style="font-size:14px;color:#34505F">{{ f.l }}</div></div>
+          </sc-for>
+        </div>
+        <p style="font-size:17px;line-height:1.55;margin:0 0 24px">{{ act.desc }}</p>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px">
+          <a href="{{ act.href }}" style="display:inline-flex;align-items:center;gap:10px;background:#9A5A2E;color:#FFFFFF;padding:12px 20px;border-radius:4px;font-weight:600;text-decoration:none;min-height:48px" style-hover="background:#7F4824;color:#FFFFFF">{{ t.viewHouse }}</a>
+          <a href="{{ act.bookHref }}" style="color:#34505F;font-weight:600;text-decoration:underline;text-underline-offset:5px">{{ t.checkDates }} →</a>
+        </div>
+      </aside>
+    </div>
+    <a href="#selishte" style="display:inline-flex;align-items:center;gap:10px;margin-top:48px;color:#34505F;font-family:'Alegreya',serif;font-size:24px;font-weight:700;text-decoration:underline;text-underline-offset:6px">{{ t.wholeBtn }} →</a>
+  </section>
+
+  <section data-screen-label="03 Sunset" style="position:relative;height:70vh;min-height:420px;overflow:hidden">
+    <img src="img/jezero_zalazak_pogled_02.webp" alt="{{ t.sunsetAlt }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(1.06) saturate(1.05)">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,27,29,0) 40%,rgba(21,27,29,.7) 100%)"></div>
+    <p style="position:absolute;left:clamp(20px,6vw,80px);right:clamp(20px,6vw,80px);bottom:clamp(32px,6vw,72px);margin:0;max-width:820px;color:#FFFFFF;font-family:'Alegreya',serif;font-weight:500;font-size:clamp(28px,3.6vw,46px);line-height:1.15">{{ t.sunset }}</p>
+  </section>
+
+  <section data-screen-label="04 Amenities" style="max-width:1240px;margin:0 auto;padding:clamp(88px,11vw,160px) clamp(20px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 80px">
+    <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(32px,4.4vw,52px);line-height:1.08;color:#34505F;margin:0;max-width:440px">{{ t.amenH }}</h2>
+    <ul style="list-style:none;margin:0;padding:0;columns:2 220px;column-gap:40px">
+      <sc-for list="{{ amen }}" as="a" hint-placeholder-count="9">
+        <li style="display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(52,80,95,.2);break-inside:avoid;font-size:17px"><i class="{{ a.icon }}" aria-hidden="true" style="font-size:24px;color:#34505F;flex:none"></i>{{ a.label }}</li>
+      </sc-for>
+    </ul>
+  </section>
+
+  <section data-screen-label="05 Whole village" style="background:#26392F;color:#EEF0EE">
+    <div style="max-width:1240px;margin:0 auto;padding:clamp(88px,11vw,160px) clamp(20px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:48px 80px;align-items:center">
+      <img src="img/veranda_trpezarija_03.webp" alt="{{ t.tableAlt }}" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block;filter:brightness(1.08) saturate(1.05)">
+      <div>
+        <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(32px,4.4vw,52px);line-height:1.08;margin:0 0 20px">{{ t.groupH }}</h2>
+        <p style="font-size:18px;line-height:1.6;margin:0 0 32px;max-width:520px">{{ t.groupP }}</p>
+        <a href="#selishte" style="display:inline-flex;align-items:center;gap:10px;background:#9A5A2E;color:#FFFFFF;padding:14px 22px;border-radius:4px;font-weight:600;text-decoration:none;min-height:48px" style-hover="background:#7F4824;color:#FFFFFF">{{ t.groupBtn }} <i class="ph-light ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="06 Getting here" style="max-width:1240px;margin:0 auto;padding:clamp(88px,11vw,160px) clamp(20px,4vw,40px)">
+    <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(32px,4.4vw,52px);line-height:1.08;color:#34505F;margin:0 0 48px">{{ t.getH }}</h2>
+    <ol style="list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border-top:2px solid #34505F">
+      <li style="padding:20px 20px 0 0;position:relative"><span style="position:absolute;top:-8px;left:0;width:14px;height:14px;background:#9A5A2E;transform:rotate(45deg)"></span><div style="font-family:'Alegreya',serif;font-weight:700;font-size:22px;padding-top:8px">Batak Bay Village</div><div style="font-size:15px;color:#34505F">{{ t.address }}</div></li>
+      <sc-for list="{{ dist }}" as="d" hint-placeholder-count="3">
+        <li style="padding:20px 20px 0 0;position:relative"><div style="font-size:32px;font-weight:600;font-variant-numeric:tabular-nums;padding-top:4px">{{ d.km }}</div><div style="font-size:16px">{{ d.label }}</div></li>
+      </sc-for>
+    </ol>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Batak+Bay+Village+Batak" target="_blank" rel="noopener" style="color:#34505F;font-weight:600;text-decoration:underline;text-underline-offset:5px">{{ t.mapsBtn }} ↗</a>
+  </section>
+
+  <sc-if value="{{ showReviews }}" hint-placeholder-val="{{ false }}">
+    <section data-screen-label="Reviews (hidden)" style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,40px) 120px">
+      <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:40px;color:#34505F;margin:0 0 24px">{{ t.reviews }}</h2>
+      <sc-for list="{{ reviews }}" as="rv" hint-placeholder-count="0"><blockquote style="margin:0 0 24px;font-size:18px">{{ rv.text }} <cite style="display:block;font-size:15px;color:#34505F">{{ rv.author }}</cite></blockquote></sc-for>
+    </section>
+  </sc-if>
+
+  <section data-screen-label="07 Final CTA" style="position:relative;min-height:80vh;display:flex;align-items:flex-end;overflow:hidden;background:#151B1D">
+    <img src="img/kuce_spolja_03.webp" alt="{{ t.nightAlt }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.12)">
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,27,29,.1) 30%,rgba(21,27,29,.8) 100%)"></div>
+    <div style="position:relative;max-width:1240px;width:100%;margin:0 auto;padding:clamp(56px,8vw,96px) clamp(20px,4vw,40px);color:#FFFFFF">
+      <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(30px,4vw,48px);line-height:1.1;margin:0 0 28px;max-width:720px">{{ t.ctaH }}</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a href="#rezervacija" style="display:inline-flex;align-items:center;gap:10px;background:#9A5A2E;color:#FFFFFF;padding:14px 22px;border-radius:4px;font-weight:600;text-decoration:none;min-height:48px" style-hover="background:#7F4824;color:#FFFFFF">{{ t.book }}</a>
+        <sc-for list="{{ msgContacts }}" as="c" hint-placeholder-count="2">
+          <a href="{{ c.href }}" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #FFFFFF;color:#FFFFFF;padding:13px 20px;border-radius:4px;font-weight:600;text-decoration:none;min-height:48px" style-hover="background:rgba(255,255,255,.12);color:#FFFFFF"><i class="{{ c.icon }}" style="font-size:20px"></i>{{ c.label }}</a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+</sc-if>
+
+<sc-if value="{{ isKushti }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Kushti" style="padding-top:72px">
+    <div style="max-width:1240px;margin:0 auto;padding:72px clamp(20px,4vw,40px) 24px">
+      <h1 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(40px,5.5vw,68px);line-height:1.05;color:#34505F;margin:0">{{ t.housesH }}</h1>
+    </div>
+    <nav aria-label="{{ t.housesH }}" style="position:sticky;top:72px;z-index:20;background:rgba(238,240,238,.96);border-bottom:1px solid rgba(52,80,95,.2)">
+      <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:flex;gap:28px;overflow-x:auto">
+        <sc-for list="{{ units }}" as="u" hint-placeholder-count="5">
+          <a href="{{ u.href }}" style="{{ u.jumpSt }}">{{ u.name }}</a>
+        </sc-for>
+      </div>
+    </nav>
+    <sc-for list="{{ units }}" as="u" hint-placeholder-count="2">
+      <section id="{{ u.id }}" style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,120px) clamp(20px,4vw,40px);border-bottom:1px solid rgba(52,80,95,.2);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px 72px">
+        <div>
+          <button onClick="{{ u.openFirst }}" aria-label="{{ u.name }}" style="display:block;width:100%;padding:0;border:none;background:none;cursor:zoom-in">
+            <img src="{{ u.img }}" alt="{{ u.name }}" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:40% 40% 0 0 / 12% 12% 0 0;filter:brightness(1.06) saturate(1.05)">
+          </button>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px">
+            <sc-for list="{{ u.gallery }}" as="g" hint-placeholder-count="3">
+              <button onClick="{{ g.open }}" aria-label="{{ g.alt }}" style="padding:0;border:none;background:none;cursor:zoom-in"><img src="{{ g.src }}" alt="{{ g.alt }}" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover;display:block;filter:brightness(1.06)"></button>
+            </sc-for>
+          </div>
+        </div>
+        <div>
+          <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(32px,4vw,46px);color:#34505F;margin:0 0 16px">{{ u.name }}</h2>
+          <div style="display:flex;gap:32px;margin-bottom:16px">
+            <sc-for list="{{ u.facts }}" as="f" hint-placeholder-count="3">
+              <div><div style="font-size:28px;font-weight:600;font-variant-numeric:tabular-nums">{{ f.n }}</div><div style="font-size:14px;color:#34505F">{{ f.l }}</div></div>
+            </sc-for>
+          </div>
+          <p style="font-size:17px;line-height:1.6;margin:0 0 20px">{{ u.desc }}</p>
+          <p style="font-size:15px;line-height:1.6;margin:0 0 20px;color:#34505F">{{ t.unitAmen }}</p>
+          <p style="font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;margin:0 0 28px">{{ u.priceTxt }}</p>
+          <h3 style="font-size:15px;font-weight:600;margin:0 0 12px;text-transform:uppercase;letter-spacing:.08em;color:#34505F">{{ t.occupancy }}</h3>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-bottom:12px">
+            <sc-for list="{{ u.months }}" as="m" hint-placeholder-count="2">
+              <div>
+                <div style="font-weight:600;margin-bottom:6px;text-transform:capitalize">{{ m.title }}</div>
+                <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:2px;font-size:13px;font-variant-numeric:tabular-nums">
+                  <sc-for list="{{ weekdays }}" as="wd" hint-placeholder-count="7"><div style="text-align:center;color:#34505F;padding:4px 0">{{ wd }}</div></sc-for>
+                  <sc-for list="{{ m.cells }}" as="c" hint-placeholder-count="30"><div style="{{ c.st }}">{{ c.label }}</div></sc-for>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display:flex;gap:20px;font-size:14px;margin-bottom:32px"><span style="display:flex;align-items:center;gap:6px"><span style="width:12px;height:12px;background:#FFFFFF;border:1px solid rgba(52,80,95,.3)"></span>{{ t.free }}</span><span style="display:flex;align-items:center;gap:6px"><span style="width:12px;height:12px;background:#A79AB8"></span>{{ t.booked }}</span></div>
+          <a href="{{ u.bookHref }}" style="display:inline-flex;align-items:center;gap:10px;background:#9A5A2E;color:#FFFFFF;padding:14px 22px;border-radius:4px;font-weight:600;text-decoration:none;min-height:48px" style-hover="background:#7F4824;color:#FFFFFF">{{ t.bookThis }} <i class="ph-light ph-arrow-right"></i></a>
+        </div>
+      </section>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{ isSelishte }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Selishte" style="padding-top:72px">
+    <div style="max-width:1240px;margin:0 auto;padding:72px clamp(20px,4vw,40px) clamp(88px,10vw,140px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:56px 80px">
+      <div>
+        <h1 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(40px,5.5vw,64px);line-height:1.05;color:#34505F;margin:0 0 20px">{{ t.selH }}</h1>
+        <p style="font-size:18px;line-height:1.6;margin:0 0 28px">{{ t.selIntro }}</p>
+        <ul style="list-style:none;margin:0 0 32px;padding:0">
+          <sc-for list="{{ t.gets }}" as="x" hint-placeholder-count="4"><li style="padding:12px 0;border-bottom:1px solid rgba(52,80,95,.2);font-size:17px">{{ x }}</li></sc-for>
+        </ul>
+        <p style="font-size:22px;font-weight:600;margin:0 0 48px">{{ t.priceReq }}</p>
+        <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:32px;color:#34505F;margin:0 0 20px">{{ t.calcH }}</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:24px 40px;margin-bottom:28px">
+          <sc-for list="{{ gSteppers }}" as="st" hint-placeholder-count="2">
+            <div><div style="font-size:15px;margin-bottom:6px">{{ st.label }}</div><div style="display:flex;align-items:center;border:1px solid rgba(52,80,95,.4);border-radius:4px"><button onClick="{{ st.dec }}" aria-label="−" style="width:44px;height:44px;border:none;background:none;font-size:20px;cursor:pointer;color:#34505F">−</button><span style="min-width:36px;text-align:center;font-size:18px;font-weight:600;font-variant-numeric:tabular-nums">{{ st.v }}</span><button onClick="{{ st.inc }}" aria-label="+" style="width:44px;height:44px;border:none;background:none;font-size:20px;cursor:pointer;color:#34505F">+</button></div></div>
+          </sc-for>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:end">
+          <sc-for list="{{ alloc }}" as="a" hint-placeholder-count="5">
+            <div>
+              <div style="position:relative;height:96px;border:1px solid #34505F;overflow:hidden;background:#FFFFFF"><div style="{{ a.fillSt }}"></div></div>
+              <div style="font-size:13px;margin-top:6px;line-height:1.3">{{ a.name }}</div>
+              <div style="font-size:15px;font-weight:600;font-variant-numeric:tabular-nums">{{ a.n }} / {{ a.cap }}</div>
+            </div>
+          </sc-for>
+        </div>
+        <sc-if value="{{ overflow }}" hint-placeholder-val="{{ false }}"><p style="margin:16px 0 0;color:#9A5A2E;font-weight:600">{{ t.overflow }}</p></sc-if>
+      </div>
+      <form onSubmit="{{ sendGroup }}" style="display:flex;flex-direction:column;gap:16px;align-self:start;background:#FFFFFF;padding:clamp(24px,3vw,40px);border-top:3px solid #9A5A2E">
+        <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:30px;color:#34505F;margin:0 0 4px">{{ t.groupBtn }}</h2>
+        <sc-for list="{{ gFields }}" as="fd" hint-placeholder-count="5">
+          <label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600">{{ fd.label }}<input type="{{ fd.type }}" value="{{ fd.v }}" onChange="{{ fd.on }}" autocomplete="{{ fd.ac }}" style="height:48px;padding:0 12px;border:1px solid rgba(52,80,95,.4);border-radius:4px;font:inherit;font-weight:400;font-size:16px;background:#FFFFFF;color:#151B1D"></label>
+        </sc-for>
+        <label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600">{{ t.occasion }}
+          <select value="{{ gOccasion }}" onChange="{{ onOccasion }}" style="height:48px;padding:0 12px;border:1px solid rgba(52,80,95,.4);border-radius:4px;font:inherit;font-weight:400;font-size:16px;background:#FFFFFF">
+            <sc-for list="{{ occasions }}" as="o" hint-placeholder-count="4"><option value="{{ o.v }}">{{ o.label }}</option></sc-for>
+          </select>
+        </label>
+        <label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600">{{ t.message }}<textarea value="{{ gMessage }}" onChange="{{ onGMessage }}" rows="4" style="padding:12px;border:1px solid rgba(52,80,95,.4);border-radius:4px;font:inherit;font-weight:400;font-size:16px;resize:vertical"></textarea></label>
+        <sc-if value="{{ gErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:0;color:#9A5A2E;font-weight:600">{{ gErr }}</p></sc-if>
+        <button type="submit" style="height:52px;background:#9A5A2E;color:#FFFFFF;border:none;border-radius:4px;font:inherit;font-weight:600;font-size:16px;cursor:pointer" style-hover="background:#7F4824">{{ gBtnLabel }}</button>
+        <sc-if value="{{ gOk }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;color:#26392F;font-weight:600">{{ t.okQ }}</p></sc-if>
+        <sc-if value="{{ gFail }}" hint-placeholder-val="{{ false }}">
+          <div role="alert"><p style="margin:0 0 10px;color:#9A5A2E;font-weight:600">{{ t.fail }}</p><div style="display:flex;gap:16px"><sc-for list="{{ msgContacts }}" as="c" hint-placeholder-count="2"><a href="{{ c.href }}" style="font-weight:600">{{ c.label }}</a></sc-for></div></div>
+        </sc-if>
+      </form>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ isRez }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Rezervacija" style="padding-top:72px">
+    <!-- OVDE IDE SMOOBU BOOKING ENGINE (sinhronizacija sa Booking.com) -->
+    <div style="max-width:980px;margin:0 auto;padding:64px clamp(20px,4vw,40px) clamp(88px,10vw,140px)">
+      <h1 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(40px,5.5vw,64px);line-height:1.05;color:#34505F;margin:0 0 32px">{{ t.book }}</h1>
+      <sc-if value="{{ rDone }}" hint-placeholder-val="{{ false }}">
+        <div role="status" style="padding:48px 0;animation:bbFade .8s cubic-bezier(.2,.7,.2,1) both">
+          <svg viewBox="0 0 80 80" width="72" height="72" aria-hidden="true" style="fill:none;stroke:#9A5A2E;stroke-width:3;stroke-dasharray:400;animation:bbDraw 1.2s cubic-bezier(.2,.7,.2,1) both"><path d="M0 0H80V12H68C50 14 30 24 21 42C15 54 13 66 13 80H0Z"></path></svg>
+          <p style="font-family:'Alegreya',serif;font-size:clamp(26px,3vw,36px);line-height:1.25;color:#26392F;margin:24px 0 0;max-width:640px;animation:bbFade .8s cubic-bezier(.2,.7,.2,1) .8s both">{{ t.ok }}</p>
+        </div>
+      </sc-if>
+      <sc-if value="{{ rForm }}" hint-placeholder-val="{{ true }}">
+        <ol style="list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+          <sc-for list="{{ steps }}" as="sp" hint-placeholder-count="3"><li style="{{ sp.st }}">{{ sp.n }}. {{ sp.label }}</li></sc-for>
+        </ol>
+        <div style="height:3px;background:rgba(52,80,95,.15);margin-bottom:40px"><div style="{{ progSt }}"></div></div>
+
+        <div style="{{ stepSt }}">
+        <sc-if value="{{ step0 }}" hint-placeholder-val="{{ true }}">
+          <h2 style="font-size:18px;font-weight:600;margin:0 0 12px">{{ t.chooseUnit }}</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px">
+            <sc-for list="{{ rUnits }}" as="ru" hint-placeholder-count="6"><button aria-pressed="{{ ru.on }}" onClick="{{ ru.pick }}" style="{{ ru.st }}">{{ ru.name }}</button></sc-for>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+            <h2 style="font-size:18px;font-weight:600;margin:0">{{ t.pickDates }}</h2>
+            <div style="display:flex;gap:4px">
+              <button onClick="{{ prevMonth }}" disabled="{{ noPrev }}" aria-label="‹" style="width:44px;height:44px;border:1px solid rgba(52,80,95,.3);background:#FFFFFF;border-radius:4px;cursor:pointer;font-size:18px;color:#34505F">‹</button>
+              <button onClick="{{ nextMonth }}" aria-label="›" style="width:44px;height:44px;border:1px solid rgba(52,80,95,.3);background:#FFFFFF;border-radius:4px;cursor:pointer;font-size:18px;color:#34505F">›</button>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px">
+            <sc-for list="{{ rMonths }}" as="m" hint-placeholder-count="2">
+              <div>
+                <div style="font-family:'Alegreya',serif;font-weight:700;font-size:22px;margin-bottom:8px;text-transform:capitalize;color:#34505F">{{ m.title }}</div>
+                <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:2px;font-variant-numeric:tabular-nums">
+                  <sc-for list="{{ weekdays }}" as="wd" hint-placeholder-count="7"><div style="text-align:center;font-size:13px;color:#34505F;padding:6px 0">{{ wd }}</div></sc-for>
+                  <sc-for list="{{ m.cells }}" as="c" hint-placeholder-count="30"><button disabled="{{ c.dis }}" onClick="{{ c.onClick }}" aria-label="{{ c.aria }}" style="{{ c.st }}">{{ c.label }}</button></sc-for>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:24px;font-size:17px;font-variant-numeric:tabular-nums">
+            <span>{{ t.arrival }}: <strong>{{ rInTxt }}</strong></span><span>{{ t.departure }}: <strong>{{ rOutTxt }}</strong></span><span>{{ rNightsTxt }}</span>
+          </div>
+          <p style="font-size:14px;color:#34505F;margin:8px 0 0">{{ t.minN }}</p>
+        </sc-if>
+        <sc-if value="{{ step1 }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-wrap:wrap;gap:24px 48px;margin-bottom:28px">
+            <sc-for list="{{ rSteppers }}" as="st" hint-placeholder-count="2">
+              <div><div style="font-size:15px;margin-bottom:6px">{{ st.label }}</div><div style="display:flex;align-items:center;border:1px solid rgba(52,80,95,.4);border-radius:4px;background:#FFFFFF"><button onClick="{{ st.dec }}" aria-label="−" style="width:48px;height:48px;border:none;background:none;font-size:20px;cursor:pointer;color:#34505F">−</button><span style="min-width:40px;text-align:center;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums">{{ st.v }}</span><button onClick="{{ st.inc }}" aria-label="+" style="width:48px;height:48px;border:none;background:none;font-size:20px;cursor:pointer;color:#34505F">+</button></div></div>
+            </sc-for>
+            <div><div style="font-size:15px;margin-bottom:6px">{{ t.pet }}</div><div style="display:flex;gap:6px"><button aria-pressed="{{ petYes }}" onClick="{{ setPetYes }}" style="{{ petYesSt }}">{{ t.yes }}</button><button aria-pressed="{{ petNo }}" onClick="{{ setPetNo }}" style="{{ petNoSt }}">{{ t.no }}</button></div></div>
+          </div>
+          <p style="font-size:15px;line-height:1.6;margin:0;color:#34505F;max-width:620px">{{ t.capTxt }} {{ rCap }}. {{ t.rules }}</p>
+        </sc-if>
+        <sc-if value="{{ step2 }}" hint-placeholder-val="{{ false }}">
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px">
+            <div style="display:flex;flex-direction:column;gap:16px">
+              <sc-for list="{{ rFields }}" as="fd" hint-placeholder-count="3">
+                <label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600">{{ fd.label }}<input type="{{ fd.type }}" value="{{ fd.v }}" onChange="{{ fd.on }}" autocomplete="{{ fd.ac }}" style="height:48px;padding:0 12px;border:1px solid rgba(52,80,95,.4);border-radius:4px;font:inherit;font-weight:400;font-size:16px;background:#FFFFFF;color:#151B1D"></label>
+              </sc-for>
+              <label style="display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600">{{ t.note }}<textarea value="{{ rNote }}" onChange="{{ onRNote }}" rows="3" style="padding:12px;border:1px solid rgba(52,80,95,.4);border-radius:4px;font:inherit;font-weight:400;font-size:16px;resize:vertical"></textarea></label>
+            </div>
+            <div style="background:#FFFFFF;padding:28px;border-top:3px solid #34505F;align-self:start">
+              <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:26px;color:#34505F;margin:0 0 16px">{{ t.review }}</h2>
+              <dl style="margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px;font-size:16px;font-variant-numeric:tabular-nums">
+                <sc-for list="{{ summary }}" as="sm" hint-placeholder-count="5"><dt style="color:#34505F">{{ sm.k }}</dt><dd style="margin:0;font-weight:600">{{ sm.v }}</dd></sc-for>
+              </dl>
+              <div style="border-top:1px solid rgba(52,80,95,.2);margin-top:20px;padding-top:16px"><div style="font-size:14px;color:#34505F">{{ t.total }}</div><div style="font-size:30px;font-weight:600;font-variant-numeric:tabular-nums">{{ totalTxt }}</div></div>
+            </div>
+          </div>
+        </sc-if>
+        </div>
+
+        <sc-if value="{{ rErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:24px 0 0;color:#9A5A2E;font-weight:600">{{ rErr }}</p></sc-if>
+        <sc-if value="{{ rFail }}" hint-placeholder-val="{{ false }}">
+          <div role="alert" style="margin-top:24px"><p style="margin:0 0 10px;color:#9A5A2E;font-weight:600">{{ t.fail }}</p><div style="display:flex;gap:12px;flex-wrap:wrap"><sc-for list="{{ rFallback }}" as="c" hint-placeholder-count="2"><a href="{{ c.href }}" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #34505F;padding:10px 16px;border-radius:4px;font-weight:600;text-decoration:none"><i class="{{ c.icon }}"></i>{{ c.label }}</a></sc-for></div></div>
+        </sc-if>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:40px;gap:16px">
+          <sc-if value="{{ canBack }}" hint-placeholder-val="{{ false }}"><button onClick="{{ rBack }}" style="background:none;border:none;color:#34505F;font:inherit;font-weight:600;font-size:16px;cursor:pointer;text-decoration:underline;text-underline-offset:5px;min-height:44px">← {{ t.back }}</button></sc-if>
+          <span></span>
+          <button onClick="{{ rNext }}" style="display:inline-flex;align-items:center;gap:10px;background:#9A5A2E;color:#FFFFFF;padding:14px 26px;border:none;border-radius:4px;font:inherit;font-weight:600;font-size:16px;cursor:pointer;min-height:52px" style-hover="background:#7F4824">{{ nextLabel }} <i class="ph-light ph-arrow-right"></i></button>
+        </div>
+      </sc-if>
+      <div style="margin-top:72px;padding-top:28px;border-top:1px solid rgba(52,80,95,.2)">
+        <p style="font-family:'Alegreya',serif;font-size:24px;font-weight:700;color:#34505F;margin:0 0 14px">{{ t.prefer }}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px"><sc-for list="{{ contacts }}" as="c" hint-placeholder-count="3"><a href="{{ c.href }}" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #34505F;padding:11px 18px;border-radius:4px;font-weight:600;text-decoration:none;min-height:44px"><i class="{{ c.icon }}" style="font-size:20px"></i>{{ c.label }}</a></sc-for></div>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ isNaokolo }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Naokolo" style="padding-top:72px">
+    <div style="max-width:1240px;margin:0 auto;padding:72px clamp(20px,4vw,40px) clamp(88px,10vw,140px)">
+      <h1 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(40px,5.5vw,64px);line-height:1.05;color:#34505F;margin:0 0 48px">{{ t.aroundH }}</h1>
+      <img src="img/jezero_zalazak_pogled_05.webp" alt="{{ t.lake }}" loading="lazy" style="width:100%;height:clamp(280px,46vw,560px);object-fit:cover;display:block;filter:brightness(1.06);margin-bottom:56px">
+      <sc-for list="{{ places }}" as="pl" hint-placeholder-count="4">
+        <div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 32px;padding:28px 0;border-bottom:1px solid rgba(52,80,95,.2);align-items:baseline">
+          <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(26px,3vw,34px);color:#34505F;margin:0">{{ pl.name }}</h2>
+          <span style="font-size:22px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap">{{ pl.km }}</span>
+          <p style="grid-column:1 / -1;font-size:17px;line-height:1.6;margin:0;max-width:640px">{{ pl.text }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ isKontakt }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Kontakt" style="padding-top:72px">
+    <div style="max-width:1240px;margin:0 auto;padding:72px clamp(20px,4vw,40px) clamp(88px,10vw,140px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px 80px">
+      <div>
+        <h1 style="font-family:'Alegreya',serif;font-weight:700;font-size:clamp(40px,5.5vw,64px);line-height:1.05;color:#34505F;margin:0 0 28px">{{ t.contactH }}</h1>
+        <p style="font-size:18px;margin:0 0 8px">{{ t.host }}</p>
+        <a href="tel:+359878870899" style="display:block;font-size:30px;font-weight:600;font-variant-numeric:tabular-nums;text-decoration:none;margin-bottom:20px">+359 87 887 0899</a>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px"><sc-for list="{{ contacts }}" as="c" hint-placeholder-count="3"><a href="{{ c.href }}" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #34505F;padding:11px 18px;border-radius:4px;font-weight:600;text-decoration:none;min-height:44px"><i class="{{ c.icon }}" style="font-size:20px"></i>{{ c.label }}</a></sc-for></div>
+        <dl style="margin:0;display:grid;grid-template-columns:auto 1fr;gap:14px 24px;font-size:17px">
+          <dt style="color:#34505F">{{ t.emailL }}</dt><dd style="margin:0">[UPISATI]</dd>
+          <dt style="color:#34505F">{{ t.addressL }}</dt><dd style="margin:0">{{ t.address }}</dd>
+        </dl>
+        <h2 style="font-family:'Alegreya',serif;font-weight:700;font-size:28px;color:#34505F;margin:48px 0 12px">{{ t.arrH }}</h2>
+        <p style="font-size:17px;line-height:1.6;margin:0">{{ t.arrP }}</p>
+      </div>
+      <div>
+        <sc-if value="{{ mapLoaded }}" hint-placeholder-val="{{ false }}">
+          <iframe title="Google Maps" src="https://www.google.com/maps?q=Batak+Bay+Village,+Batak&amp;output=embed" loading="lazy" style="width:100%;aspect-ratio:1;border:0;display:block"></iframe>
+        </sc-if>
+        <sc-if value="{{ mapIdle }}" hint-placeholder-val="{{ true }}">
+          <div style="aspect-ratio:1;background:#DDE2DA;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center">
+            <button onClick="{{ loadMap }}" style="display:inline-flex;align-items:center;gap:10px;background:#9A5A2E;color:#FFFFFF;padding:14px 22px;border:none;border-radius:4px;font:inherit;font-weight:600;font-size:16px;cursor:pointer;min-height:48px" style-hover="background:#7F4824"><i class="ph-light ph-map-pin"></i>{{ t.showMap }}</button>
+            <p style="margin:0;font-size:14px;color:#34505F;max-width:320px">{{ t.mapNote }}</p>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </div>
+</sc-if>
+</main>
+
+<footer style="background:#26392F;color:#EEF0EE;padding:72px clamp(20px,4vw,40px) 28px;font-size:16px">
+  <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px">
+    <div style="line-height:1.7">
+      <div style="font-family:'Alegreya',serif;font-weight:700;font-size:22px;margin-bottom:8px">Batak Bay Village</div>
+      <div>{{ t.address }}</div>
+      <a href="tel:+359878870899" style="color:#EEF0EE">+359 87 887 0899</a>
+      <div>[UPISATI email]</div>
+    </div>
+    <nav aria-label="Footer" style="display:flex;flex-direction:column;gap:8px">
+      <sc-for list="{{ footerLinks }}" as="n" hint-placeholder-count="6"><a href="{{ n.href }}" style="color:#EEF0EE;text-decoration:none" style-hover="text-decoration:underline;color:#FFFFFF">{{ n.label }}</a></sc-for>
+    </nav>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <a href="https://www.booking.com/hotel/bg/batak-bay-village.html" target="_blank" rel="noopener" style="color:#EEF0EE">Booking.com ↗</a>
+      <span style="font-size:14px;color:#B9C4BD">{{ t.license }}</span>
+    </div>
+  </div>
+  <div style="max-width:1240px;margin:48px auto 0;padding-top:20px;border-top:1px solid rgba(238,240,238,.2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:#B9C4BD">
+    <span>© 2026 Batak Bay Village</span>
+    <a href="https://avellagency.online" target="_blank" rel="noopener" style="color:#B9C4BD">{{ t.made }}</a>
+  </div>
+</footer>
+
+<sc-if value="{{ mobile }}" hint-placeholder-val="{{ false }}">
+  <div style="{{ barSt }}">
+    <sc-for list="{{ contacts }}" as="c" hint-placeholder-count="3">
+      <a href="{{ c.href }}" style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:15px;border-right:1px solid rgba(255,255,255,.15)"><i class="{{ c.icon }}" style="font-size:20px"></i>{{ c.label }}</a>
+    </sc-for>
+  </div>
+</sc-if>
+
+<sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+  <div role="dialog" aria-modal="true" aria-label="{{ lbAlt }}" onClick="{{ lbClose }}" style="position:fixed;inset:0;z-index:100;background:rgba(21,27,29,.94);display:flex;align-items:center;justify-content:center;padding:56px 16px;animation:bbFade .3s ease both">
+    <img src="{{ lbSrc }}" alt="{{ lbAlt }}" onClick="{{ stop }}" onTouchStart="{{ lbTouchStart }}" onTouchEnd="{{ lbTouchEnd }}" style="max-width:100%;max-height:100%;object-fit:contain;filter:brightness(1.06)">
+    <button onClick="{{ lbClose }}" aria-label="{{ t.close }}" style="position:absolute;top:12px;right:12px;width:48px;height:48px;border:none;background:none;color:#FFFFFF;font-size:28px;cursor:pointer"><i class="ph-light ph-x"></i></button>
+    <button onClick="{{ lbPrev }}" aria-label="‹" style="position:absolute;left:8px;top:50%;width:48px;height:48px;border:none;background:none;color:#FFFFFF;font-size:30px;cursor:pointer"><i class="ph-light ph-caret-left"></i></button>
+    <button onClick="{{ lbNext }}" aria-label="›" style="position:absolute;right:8px;top:50%;width:48px;height:48px;border:none;background:none;color:#FFFFFF;font-size:30px;cursor:pointer"><i class="ph-light ph-caret-right"></i></button>
+  </div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;lang&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;bg&quot;,&quot;en&quot;],&quot;default&quot;:&quot;bg&quot;,&quot;tsType&quot;:&quot;'bg'|'en'&quot;},&quot;verandaFrame&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+// ---- Konstante (uredi ovde) ----
+const PHONE = '+359878870899';
+const WEB3FORMS_KEY = 'OVDE_KLJUC';
+const MIN_NIGHTS = 2; // PROVERITI
+const PRICES = { panorama: null, 'side-view': null, 'bungalo-1': null, 'bungalo-2': null, 'bungalo-3': null, whole: null }; // UPISATI €/noć
+// PRIMER zauzetih noći – zameniti pravim (ili Smoobu)
+const BOOKED_DATES = { panorama: ['2026-12-24', '2026-12-25', '2026-12-26'], 'side-view': ['2026-12-30', '2026-12-31', '2027-01-01'], 'bungalo-1': [], 'bungalo-2': ['2026-12-12', '2026-12-13'], 'bungalo-3': [] };
+const REVIEWS = []; // sekcija „Отзиви“ se prikazuje tek kad ovde ima pravih
+const P = 'img/';
+// Raspored fotki po kućama NIJE potvrđen (PROVERITI) – zasad spoljne fotke i veranda.
+const UNITS = [
+  { id: 'panorama', cap: 4, bedrooms: 2, baths: 2, m: [300, 196, 130, 72], imgs: ['jezero_zalazak_pogled_10.webp', 'jezero_zalazak_pogled_03.webp', 'jezero_zalazak_pogled_01.webp', 'veranda_trpezarija_03.webp'],
+    name: { bg: 'Вила Панорама', en: 'Villa Panorama' },
+    desc: { bg: 'Две спални със собствени бани, хол, напълно оборудвана кухня, голяма веранда, тераса и балкон.', en: 'Two bedrooms with private bathrooms, a living room, a fully equipped kitchen, a large veranda, a terrace and a balcony.' } },
+  { id: 'side-view', cap: 4, bedrooms: 2, baths: 1, m: [500, 212, 120, 66], imgs: ['kuce_spolja_02.webp', 'jezero_zalazak_pogled_08.webp', 'jezero_zalazak_pogled_09.webp', 'jezero_zalazak_pogled_04.webp'],
+    name: { bg: 'Вила Side View', en: 'Villa Side View' },
+    desc: { bg: 'Две спални: едната с голямо легло, другата с две отделни легла. Една баня и веранда.', en: 'Two bedrooms: one with a large bed, the other with two single beds. One bathroom and a veranda.' } },
+  { id: 'bungalo-1', cap: 2, m: [100, 236, 84, 54], imgs: ['kuce_spolja_04.webp', 'kuce_spolja_03.webp'],
+    name: { bg: 'Бунгало 1', en: 'Bungalow 1' }, desc: { bg: 'Бунгало за двама.', en: 'A bungalow for two.' } },
+  { id: 'bungalo-2', cap: 2, m: [636, 296, 84, 54], imgs: ['kuce_spolja_01.webp', 'veranda_trpezarija_05.webp', 'veranda_trpezarija_04.webp'],
+    name: { bg: 'Бунгало 2', en: 'Bungalow 2' }, desc: { bg: 'Бунгало за двама.', en: 'A bungalow for two.' } },
+  { id: 'bungalo-3', cap: 3, bedrooms: 1, m: [206, 356, 92, 56], imgs: ['jezero_zalazak_pogled_07.webp', 'jezero_zalazak_pogled_06.webp'],
+    name: { bg: 'Бунгало 3', en: 'Bungalow 3' }, desc: { bg: 'Спалня и едно единично легло. Подходящо за семейство с едно дете.', en: 'A bedroom and one single bed. Suited to a family with one child.' } },
+];
+const CYPRESSES = [[452, 302], [468, 308], [484, 302], [262, 300], [246, 310], [676, 236], [694, 246], [86, 330], [598, 384], [614, 394], [180, 200], [196, 206]];
+const PAGES = ['home', 'kushti', 'selishte', 'rezervacija', 'naokolo', 'kontakt'];
+// Export za GitHub: svaka stranica je svoj .html fajl; u dizajn-pregledu radi hash ruta.
+const FILE = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
+const EXPORTED = ['index', '404', ...PAGES.slice(1)].includes(FILE);
+const META = {
+  bg: {
+    home: ['Batak Bay Village – къщи на брега на язовир Батак', 'Две вили и три бунгала на брега на язовир Батак за 15–20 гости. Наемете една къща или цялото селище.'],
+    kushti: ['Къщите – Batak Bay Village, язовир Батак', 'Вила Панорама, Вила Side View и три бунгала на брега на язовир Батак. Капацитет, удобства и свободни дати.'],
+    selishte: ['Цялото селище за групи – Batak Bay Village', 'Наемете цялото селище на язовир Батак за 15–20 души: семейни празници, рождени дни, фирмени екскурзии.'],
+    rezervacija: ['Резервация – Batak Bay Village, Батак', 'Изберете къща и дати и изпратете запитване за резервация на брега на язовир Батак.'],
+    naokolo: ['Наоколо – язовир Батак, Велинград, Родопите', 'Какво има около Batak Bay Village: язовир Батак, град Батак (2,7 км), Велинград (30 км).'],
+    kontakt: ['Контакти – Batak Bay Village, Батак', 'Телефон, Viber и WhatsApp: +359 87 887 0899. Рабаджи дере, 4580 Батак, България.'],
+  },
+  en: {
+    home: ['Batak Bay Village – houses on the shore of Batak Reservoir', 'Two villas and three bungalows on the shore of Batak Reservoir for 15–20 guests. Rent one house or the whole village.'],
+    kushti: ['The houses – Batak Bay Village, Batak Reservoir', 'Villa Panorama, Villa Side View and three bungalows on Batak Reservoir. Capacity, amenities and availability.'],
+    selishte: ['The whole village for groups – Batak Bay Village', 'Rent the whole village on Batak Reservoir for 15–20 people: family celebrations, birthdays, company trips.'],
+    rezervacija: ['Booking – Batak Bay Village, Batak', 'Choose a house and dates and send a booking request on the shore of Batak Reservoir.'],
+    naokolo: ['Around – Batak Reservoir, Velingrad, Rhodopes', 'What is around Batak Bay Village: Batak Reservoir, Batak town (2.7 km), Velingrad (30 km).'],
+    kontakt: ['Contact – Batak Bay Village, Batak', 'Phone, Viber and WhatsApp: +359 87 887 0899. Rabadzhi dere, 4580 Batak, Bulgaria.'],
+  },
+};
+
+const T = {
+  bg: {
+    nav: ['Къщите', 'Цялото селище', 'Наоколо', 'Как да стигнете'], book: 'Резервирайте', menu: 'Меню', close: 'Затвори',
+    heroLines: ['Къщи на брега', 'на язовир Батак'], heroAlt: 'Залез над язовир Батак, гледан от дървената веранда',
+    heroSub: 'Две вили и три бунгала за 15–20 гости. Наемете една къща или цялото селище.',
+    heroCta: 'Проверете свободните дати', heroLink: 'Разгледайте къщите ↓', heroMeta: 'Батак · 2,7 км от центъра · Велинград 30 км',
+    planH: 'Пет къщи на брега', planP: 'Всяка къща се наема отделно. Изберете една, за да видите какво включва.',
+    guests: 'гости', bedrooms: 'спални', baths: 'бани', viewHouse: 'Вижте къщата', checkDates: 'Проверете датите',
+    wholeBtn: 'Цялото селище за вашата група', lake: 'Язовир Батак',
+    sunset: 'Всяка вечер слънцето залязва над водата пред верандата.', sunsetAlt: 'Облаци над язовира при залез',
+    amenH: 'Какво имате на разположение',
+    amen: ['Камина', 'Барбекю', 'Напълно оборудвана кухня', 'Климатик и отопление', 'WiFi', 'Телевизор и кабелна телевизия', 'Градина', 'Безплатен частен паркинг', 'Домашни любимци без доплащане'],
+    groupH: 'Цялото селище за една група', tableAlt: 'Дълга маса на остъклената веранда',
+    groupP: 'Двете вили и трите бунгала побират 15–20 души. Подходящо е за семейни празници, рождени дни и фирмени екскурзии. Цялото селище се предлага на промоционална цена по договаряне.',
+    groupBtn: 'Запитване за група', getH: 'Как да стигнете',
+    dist: [['Център на Батак', '2,7 км'], ['Велинград', '30 км'], ['Летище Пловдив', '72 км']], mapsBtn: 'Отворете в Google Maps',
+    ctaH: 'Изберете дати, а ние ще Ви потвърдим в рамките на деня.', nightAlt: 'Осветена къща вечер', call: 'Обадете се',
+    address: 'Рабаджи дере, 4580 Батак, България', license: 'Лиценз № 205081034', made: 'Изработка: Avella Agency', reviews: 'Отзиви',
+    housesH: 'Къщите', from: 'от', perNight: '€ / нощ', occupancy: 'Заетост', booked: 'заето', free: 'свободно', bookThis: 'Резервирайте тази къща',
+    unitAmen: 'WiFi, климатик, отопление, телевизор и кабелна телевизия, кухня, барбекю, градина, безплатен паркинг.',
+    steps: ['Къща и дати', 'Гости', 'Данни и преглед'], chooseUnit: 'Изберете къща', whole: 'Цялото селище',
+    pickDates: 'Изберете дата на пристигане и заминаване', arrival: 'Пристигане', departure: 'Заминаване', nights: 'нощувки',
+    minN: 'Минималният престой е ' + MIN_NIGHTS + ' нощувки.', errBooked: 'Периодът включва заети дати.', next: 'Напред', back: 'Назад',
+    adults: 'Възрастни', children: 'Деца', overCap: 'Гостите са повече от капацитета на къщата', capTxt: 'Капацитет:',
+    pet: 'Домашен любимец', yes: 'Да', no: 'Не', name: 'Име', phone: 'Телефон', email: 'Имейл', note: 'Бележка', review: 'Преглед',
+    house: 'Къща', dates: 'Дати', guestsL: 'Гости', total: 'Ориентировъчна цена', submit: 'Изпратете резервация', sending: 'Изпращане…',
+    ok: 'Получихме запитването Ви. Ще Ви потвърдим наличността по телефона или имейла.',
+    fail: 'Запитването не беше изпратено. Пишете ни директно:', prefer: 'Предпочитате да се обадите?',
+    rules: 'Гостите от 18 години нагоре се таксуват като възрастни. Няма бебешки кошари и допълнителни легла. Настаняване 14:00–18:00, напускане 10:00–12:00.',
+    required: 'Попълнете име, телефон и валиден имейл.', needDates: 'Изберете къща и дати.',
+    selH: 'Цялото селище за вашата група', selIntro: 'Когато наемете цялото селище, то е само за Вашата група.',
+    gets: ['Всичките 5 къщи: 2 вили и 3 бунгала', '15–20 места за спане', 'Обща морава и барбекю', 'Верандите с изглед към язовира'],
+    priceReq: 'Цена: по запитване', calcH: 'Кой къде спи', overflow: 'При повече от 15 гости разпределението се уточнява с домакина.',
+    occasion: 'Повод', occasions: ['Семеен празник', 'Рожден ден', 'Фирмена екскурзия', 'Друго'], message: 'Съобщение', sendQ: 'Изпратете запитване',
+    okQ: 'Благодарим! Получихме запитването Ви и ще се свържем с Вас.', people: 'Брой гости',
+    aroundH: 'Наоколо',
+    places: [['Язовир Батак', 'Къщите са на брега, а верандите гледат към водата.', 'на брега'], ['Батак', 'Центърът на града е на няколко минути с кола.', '2,7 км'], ['Велинград', 'Балнеоложки курорт с парк „Клептуза“ и исторически музей.', '30 км'], ['Летище Пловдив', 'Най-близкото летище.', '72 км']],
+    contactH: 'Контакти', host: 'Домакин: Дейвид Тенев', emailL: 'Имейл', addressL: 'Адрес', showMap: 'Покажете картата',
+    mapNote: 'Картата се зарежда от Google едва след като натиснете.', arrH: 'Настаняване и напускане',
+    arrP: 'Настаняване 14:00–18:00 (моля, съобщете часа на пристигане). Напускане 10:00–12:00.',
+    waHello: 'Здравейте, интересувам се от Batak Bay Village.', home: 'Начало', wd: ['пн', 'вт', 'ср', 'чт', 'пт', 'сб', 'нд'],
+  },
+  en: {
+    nav: ['Houses', 'Whole village', 'Around', 'Getting here'], book: 'Book now', menu: 'Menu', close: 'Close',
+    heroLines: ['Houses on the shore', 'of Batak Reservoir'], heroAlt: 'Sunset over Batak Reservoir seen from the wooden veranda',
+    heroSub: 'Two villas and three bungalows for 15–20 guests. Rent one house or the whole village.',
+    heroCta: 'Check available dates', heroLink: 'See the houses ↓', heroMeta: 'Batak · 2.7 km from the centre · Velingrad 30 km',
+    planH: 'Five houses on the shore', planP: 'Each house is rented separately. Choose one to see what it includes.',
+    guests: 'guests', bedrooms: 'bedrooms', baths: 'bathrooms', viewHouse: 'See the house', checkDates: 'Check dates',
+    wholeBtn: 'The whole village for your group', lake: 'Batak Reservoir',
+    sunset: 'Every evening the sun sets over the water in front of the veranda.', sunsetAlt: 'Clouds over the reservoir at sunset',
+    amenH: 'What you have at your disposal',
+    amen: ['Fireplace', 'Barbecue', 'Fully equipped kitchen', 'Air conditioning and heating', 'WiFi', 'TV and cable', 'Garden', 'Free private parking', 'Pets welcome, no extra charge'],
+    groupH: 'The whole village for one group', tableAlt: 'Long table on the glazed veranda',
+    groupP: 'The two villas and three bungalows sleep 15–20 people. Suited to family celebrations, birthdays and company trips. The whole village is offered at a promotional price, agreed on request.',
+    groupBtn: 'Group enquiry', getH: 'Getting here',
+    dist: [['Batak centre', '2.7 km'], ['Velingrad', '30 km'], ['Plovdiv Airport', '72 km']], mapsBtn: 'Open in Google Maps',
+    ctaH: 'Choose your dates and we will confirm the same day.', nightAlt: 'House lit up at night', call: 'Call',
+    address: 'Rabadzhi dere, 4580 Batak, Bulgaria', license: 'Licence No. 205081034', made: 'Made by Avella Agency', reviews: 'Reviews',
+    housesH: 'The houses', from: 'from', perNight: '€ / night', occupancy: 'Availability', booked: 'booked', free: 'available', bookThis: 'Book this house',
+    unitAmen: 'WiFi, air conditioning, heating, TV and cable, kitchen, barbecue, garden, free parking.',
+    steps: ['House and dates', 'Guests', 'Details and review'], chooseUnit: 'Choose a house', whole: 'Whole village',
+    pickDates: 'Choose arrival and departure', arrival: 'Arrival', departure: 'Departure', nights: 'nights',
+    minN: 'Minimum stay is ' + MIN_NIGHTS + ' nights.', errBooked: 'The period includes booked dates.', next: 'Next', back: 'Back',
+    adults: 'Adults', children: 'Children', overCap: 'More guests than the house sleeps', capTxt: 'Sleeps:',
+    pet: 'Pet', yes: 'Yes', no: 'No', name: 'Name', phone: 'Phone', email: 'Email', note: 'Note', review: 'Review',
+    house: 'House', dates: 'Dates', guestsL: 'Guests', total: 'Estimated price', submit: 'Send booking request', sending: 'Sending…',
+    ok: 'We have received your request. We will confirm availability by phone or email.',
+    fail: 'The request was not sent. Write to us directly:', prefer: 'Prefer to call?',
+    rules: 'Guests aged 18 and over are charged as adults. No cots or extra beds. Check-in 14:00–18:00, check-out 10:00–12:00.',
+    required: 'Please fill in name, phone and a valid email.', needDates: 'Choose a house and dates.',
+    selH: 'The whole village for your group', selIntro: 'When you rent the whole village, it is for your group only.',
+    gets: ['All 5 houses: 2 villas and 3 bungalows', '15–20 beds', 'Shared lawn and barbecue', 'Verandas facing the reservoir'],
+    priceReq: 'Price: on request', calcH: 'Who sleeps where', overflow: 'For more than 15 guests the arrangement is agreed with the host.',
+    occasion: 'Occasion', occasions: ['Family celebration', 'Birthday', 'Company trip', 'Other'], message: 'Message', sendQ: 'Send enquiry',
+    okQ: 'Thank you. We have received your enquiry and will contact you.', people: 'Number of guests',
+    aroundH: 'Around the village',
+    places: [['Batak Reservoir', 'The houses stand on the shore and the verandas face the water.', 'on the shore'], ['Batak', 'The town centre is a few minutes away by car.', '2.7 km'], ['Velingrad', 'Spa town with Kleptuza park and a history museum.', '30 km'], ['Plovdiv Airport', 'The nearest airport.', '72 km']],
+    contactH: 'Contact', host: 'Host: Deivid Tenev', emailL: 'Email', addressL: 'Address', showMap: 'Show the map',
+    mapNote: 'The map loads from Google only after you click.', arrH: 'Arrival and departure',
+    arrP: 'Check-in 14:00–18:00 (please let us know your arrival time). Check-out 10:00–12:00.',
+    waHello: "Hello, I'm interested in Batak Bay Village.", home: 'Home', wd: ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'],
+  },
+};
+const AMEN_ICONS = ['ph-light ph-fire', 'ph-light ph-campfire', 'ph-light ph-cooking-pot', 'ph-light ph-thermometer-simple', 'ph-light ph-wifi-high', 'ph-light ph-television-simple', 'ph-light ph-plant', 'ph-light ph-car', 'ph-light ph-paw-print'];
+const pad = n => String(n).padStart(2, '0');
+const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const fmt = k => k ? k.split('-').reverse().join('.') : '—';
+const addDay = (k, n) => { const [y, m, d] = k.split('-').map(Number); return iso(new Date(y, m - 1, d + n)); };
+const nightsOf = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
+const bookedSet = id => new Set(id === 'whole' || !id ? Object.values(BOOKED_DATES).flat() : BOOKED_DATES[id] || []);
+const EASE = 'cubic-bezier(.2,.7,.2,1)';
+
+class Component extends DCLogic {
+  state = { page: 'home', sub: null, lang: null, w: 1200, y: 0, vh: 800, menu: false, hover: null, sel: 'panorama', mapIn: false, lb: null, barIn: false,
+    r: { step: 0, unit: null, in: null, out: null, off: 0, adults: 2, children: 0, pet: false, name: '', phone: '', email: '', note: '' }, rErr: null, dir: 1,
+    g: { adults: 10, children: 4, name: '', phone: '', email: '', in: '', out: '', occasion: '0', message: '' }, gErr: null,
+    sending: null, sent: null, mapLoaded: false };
+
+  mapRef = el => {
+    if (this.io) this.io.disconnect();
+    if (!el) return;
+    this.io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { this.setState({ mapIn: true }); this.io.disconnect(); } }, { threshold: 0.2 });
+    this.io.observe(el);
+  };
+
+  componentDidMount() {
+    this.reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q === 'bg' || q === 'en') this.setState({ lang: q });
+    this.onHash = () => this.route();
+    this.onScroll = () => { if (this.raf) return; this.raf = requestAnimationFrame(() => { this.raf = null; this.setState({ y: scrollY }); }); };
+    this.onResize = () => this.setState({ w: innerWidth, vh: innerHeight });
+    this.onKey = e => {
+      if (!this.state.lb) return;
+      if (e.key === 'Escape') this.setState({ lb: null });
+      if (e.key === 'ArrowRight') this.lbStep(1);
+      if (e.key === 'ArrowLeft') this.lbStep(-1);
+    };
+    this.onLink = e => {
+      const a = EXPORTED && e.target.closest && e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const [pg, sub] = a.getAttribute('href').slice(1).split('/');
+      if (pg && !PAGES.includes(pg)) return;
+      e.preventDefault();
+      location.href = (pg && pg !== 'home' ? pg : 'index') + '.html' + location.search + (sub ? '#' + sub : '');
+    };
+    document.addEventListener('click', this.onLink);
+    addEventListener('hashchange', this.onHash);
+    addEventListener('scroll', this.onScroll, { passive: true });
+    addEventListener('resize', this.onResize);
+    addEventListener('keydown', this.onKey);
+    this.onResize();
+    this.route();
+    this.barT = setTimeout(() => this.setState({ barIn: true }), 1000);
+  }
+  componentWillUnmount() {
+    removeEventListener('hashchange', this.onHash); document.removeEventListener('click', this.onLink); removeEventListener('scroll', this.onScroll);
+    removeEventListener('resize', this.onResize); removeEventListener('keydown', this.onKey);
+    clearTimeout(this.barT); if (this.io) this.io.disconnect();
+  }
+  lang() { return this.state.lang || this.props.lang || 'bg'; }
+  setLang(l) {
+    const u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u);
+    this.setState({ lang: l }, () => this.meta());
+  }
+  meta() {
+    const L = this.lang(), [title, desc] = META[L][this.state.page];
+    document.title = title; document.documentElement.lang = L;
+    const d = document.querySelector('meta[name="description"]'); if (d) d.setAttribute('content', desc);
+  }
+  route() {
+    let [pg, sub] = (location.hash.slice(1) || 'home').split('/');
+    if (EXPORTED) { pg = PAGES.includes(FILE) ? FILE : 'home'; sub = location.hash.slice(1); }
+    const page = PAGES.includes(pg) ? pg : 'home';
+    const upd = { page, sub: sub || null, menu: false, sent: null, rErr: null, gErr: null };
+    if (page === 'rezervacija') upd.r = { ...this.state.r, step: 0, unit: sub || this.state.r.unit, in: null, out: null };
+    this.setState(upd, () => requestAnimationFrame(() => {
+      this.meta();
+      const el = this.state.sub && this.state.page !== 'rezervacija' && document.getElementById(this.state.sub);
+      scrollTo({ top: el ? el.getBoundingClientRect().top + scrollY - 130 : 0, behavior: el ? 'smooth' : 'auto' });
+    }));
+  }
+  setR(patch) { this.setState(s => ({ r: { ...s.r, ...patch }, rErr: null })); }
+  setG(patch) { this.setState(s => ({ g: { ...s.g, ...patch }, gErr: null })); }
+  lbStep(d) { this.setState(s => { const u = UNITS.find(x => x.id === s.lb.u); return { lb: { u: u.id, i: (s.lb.i + d + u.imgs.length) % u.imgs.length } }; }); }
+
+  pickDay(key) {
+    const r = this.state.r, t = T[this.lang()], bk = bookedSet(r.unit);
+    if (!r.in || r.out || key <= r.in) {
+      if (bk.has(key)) return;
+      return this.setR({ in: key, out: null });
+    }
+    for (let d = r.in; d < key; d = addDay(d, 1)) if (bk.has(d)) return this.setState({ rErr: t.errBooked });
+    if (nightsOf(r.in, key) < MIN_NIGHTS) return this.setState({ rErr: t.minN });
+    this.setR({ out: key });
+  }
+
+  months(offset, unitId, interactive, L) {
+    const bk = bookedSet(unitId), today = iso(new Date()), r = this.state.r, now = new Date();
+    return [0, 1].map(i => {
+      const m = new Date(now.getFullYear(), now.getMonth() + offset + i, 1);
+      const days = new Date(m.getFullYear(), m.getMonth() + 1, 0).getDate(), lead = (m.getDay() + 6) % 7;
+      const cells = [];
+      for (let k = 0; k < lead; k++) cells.push({ key: 'b' + k, label: '', dis: true, st: {} });
+      for (let d = 1; d <= days; d++) {
+        const key = iso(new Date(m.getFullYear(), m.getMonth(), d)), past = key < today, isB = bk.has(key);
+        const edge = interactive && (key === r.in || key === r.out), inR = interactive && r.in && r.out && key > r.in && key < r.out;
+        const st = { height: interactive ? 44 : 30, display: 'flex', alignItems: 'center', justifyContent: 'center', border: 'none', borderRadius: edge ? '50%' : 0, font: 'inherit', fontSize: interactive ? 16 : 13,
+          background: edge ? '#9A5A2E' : inR ? 'rgba(167,154,184,.35)' : isB ? 'rgba(167,154,184,.55)' : '#FFFFFF',
+          color: edge ? '#FFFFFF' : '#151B1D', opacity: past ? 0.35 : 1, textDecoration: isB && !edge ? 'line-through' : 'none',
+          cursor: interactive && !past && !isB ? 'pointer' : 'default', transition: 'background .25s, border-radius .25s',
+          animation: interactive ? 'none' : `bbFade .4s ${EASE} ${d * 8}ms both` };
+        cells.push({ key, label: String(d), st, dis: past || (isB && !(r.in && !r.out && key > r.in)), onClick: interactive ? () => this.pickDay(key) : undefined,
+          aria: fmt(key) + (isB ? ' – ' + T[L].booked : '') });
+      }
+      return { key: m.getFullYear() + '-' + m.getMonth(), title: m.toLocaleDateString(L === 'bg' ? 'bg-BG' : 'en-GB', { month: 'long', year: 'numeric' }), cells };
+    });
+  }
+
+  async send(kind, subject, payload) {
+    this.setState({ sending: kind, sent: null });
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ access_key: WEB3FORMS_KEY, subject, ...payload }) });
+      const j = await res.json();
+      if (!j.success) throw new Error(j.message);
+      this.setState({ sending: null, sent: kind + ':ok' });
+    } catch (e) { this.setState({ sending: null, sent: kind + ':fail' }); }
+  }
+
+  renderVals() {
+    const s = this.state, L = this.lang(), t = T[L], mobile = s.w < 1080, home = s.page === 'home', r = s.r, g = s.g;
+    const solid = !home || s.y > 40 || s.menu, ink = solid ? '#151B1D' : '#FFFFFF';
+    const p = home && !this.reduced ? Math.min(1, s.y / (s.vh || 800)) : 0;
+    const hrefs = ['#kushti', '#selishte', '#naokolo', '#kontakt'], pageOf = ['kushti', 'selishte', 'naokolo', 'kontakt'];
+    const wa = txt => 'https://wa.me/359878870899?text=' + encodeURIComponent(txt);
+    const viber = { label: 'Viber', href: 'viber://chat?number=%2B359878870899', icon: 'ph-light ph-chat-circle-dots' };
+    const contacts = [{ label: t.call, href: 'tel:' + PHONE, icon: 'ph-light ph-phone' }, viber, { label: 'WhatsApp', href: wa(t.waHello), icon: 'ph-light ph-whatsapp-logo' }];
+    const langBtn = on => ({ background: 'none', border: 'none', cursor: 'pointer', color: ink, opacity: on ? 1 : 0.6, textDecoration: on ? 'underline' : 'none', textUnderlineOffset: 4, font: 'inherit', padding: '10px 6px', minHeight: 44 });
+
+    const units = UNITS.map(u => {
+      const facts = [[u.cap, t.guests], [u.bedrooms, t.bedrooms], [u.baths, t.baths]].filter(f => f[0]).map(([n, l]) => ({ n, l }));
+      const name = u.name[L];
+      return { id: u.id, name, desc: u.desc[L], img: P + u.imgs[0], facts, href: '#kushti/' + u.id, bookHref: '#rezervacija/' + u.id,
+        priceTxt: `${t.from} ${PRICES[u.id] ?? '[X]'} ${t.perNight}`,
+        jumpSt: { padding: '18px 0', whiteSpace: 'nowrap', fontWeight: 600, textDecoration: 'none', color: s.sub === u.id ? '#9A5A2E' : '#34505F', borderBottom: s.sub === u.id ? '2px solid #9A5A2E' : '2px solid transparent', transition: 'border-color .3s, color .3s' },
+        openFirst: () => this.setState({ lb: { u: u.id, i: 0 } }),
+        gallery: u.imgs.map((f, i) => ({ src: P + f, alt: name + ' ' + (i + 1), open: () => this.setState({ lb: { u: u.id, i } }) })),
+        months: s.page === 'kushti' ? this.months(0, u.id, false, L) : [] };
+    });
+    const act = units.find(u => u.id === (s.hover || s.sel));
+
+    const buildings = UNITS.map((u, i) => {
+      const [x, y, w, h] = u.m, on = (s.hover || s.sel) === u.id;
+      return { name: u.name[L], x, y, w, h, tx: x + w / 2, ty: y + h + 20,
+        hover: () => this.setState({ hover: u.id, sel: u.id }), pick: () => this.setState({ sel: u.id, hover: u.id }),
+        inSt: s.mapIn || this.reduced ? { animation: `bbFade .7s ${EASE} ${1.3 + i * 0.12}s both` } : { opacity: 0 },
+        gSt: { cursor: 'pointer', outline: 'none', opacity: s.hover && !on ? 0.4 : 1, transition: 'opacity .3s' },
+        rectSt: { fill: '#6B4630', stroke: on ? '#9A5A2E' : '#26392F', strokeWidth: on ? 5 : 1.5, transition: 'stroke .4s, stroke-width .4s' } };
+    });
+    const cypresses = CYPRESSES.map(([x, y], i) => ({ x, y, st: { fill: '#26392F', transformBox: 'fill-box', transformOrigin: '50% 100%', animation: s.mapIn || this.reduced ? `bbGrow .6s ${EASE} ${1.1 + i * 0.04}s both` : 'none', transform: s.mapIn || this.reduced ? undefined : 'scaleY(0)' } }));
+
+    // rezervacija
+    const cap = r.unit === 'whole' ? 20 : (UNITS.find(u => u.id === r.unit) || {}).cap || 0;
+    const unitName = r.unit === 'whole' ? t.whole : r.unit ? UNITS.find(u => u.id === r.unit).name[L] : '—';
+    const nights = r.in && r.out ? nightsOf(r.in, r.out) : 0, price = PRICES[r.unit || 'whole'];
+    const guests = r.adults + r.children;
+    const rNext = () => {
+      if (r.step === 0 && (!r.unit || !r.in || !r.out)) return this.setState({ rErr: t.needDates });
+      if (r.step === 1 && (r.adults < 1 || guests > cap)) return this.setState({ rErr: t.overCap + ' (' + cap + ').' });
+      if (r.step < 2) return this.setState({ r: { ...r, step: r.step + 1 }, rErr: null, dir: 1, sent: null });
+      if (!r.name.trim() || !r.phone.trim() || !/\S+@\S+\.\S+/.test(r.email)) return this.setState({ rErr: t.required });
+      this.send('rez', `Нова резервация – ${unitName} – ${fmt(r.in)}–${fmt(r.out)}`, { unit: unitName, arrival: fmt(r.in), departure: fmt(r.out), nights, adults: r.adults, children: r.children, pet: r.pet ? 'yes' : 'no', name: r.name, phone: r.phone, email: r.email, note: r.note, lang: L });
+    };
+    const fallbackMsg = `${t.waHello} ${unitName}, ${fmt(r.in)}–${fmt(r.out)}, ${guests} ${t.guests}.`;
+    const optBtn = on => ({ minHeight: 44, padding: '10px 16px', borderRadius: 4, font: 'inherit', fontWeight: 600, fontSize: 15, cursor: 'pointer', border: on ? '1px solid #9A5A2E' : '1px solid rgba(52,80,95,.4)', background: on ? '#9A5A2E' : '#FFFFFF', color: on ? '#FFFFFF' : '#151B1D', transition: 'background .2s' });
+    const stepper = (label, v, set) => ({ label, v, dec: () => set(Math.max(0, v - 1)), inc: () => set(Math.min(40, v + 1)) });
+    const field = (label, key, type, ac, obj, setter) => ({ label, type, ac, v: obj[key], on: e => setter({ [key]: e.target.value }) });
+
+    // grupa
+    let rem = g.adults + g.children;
+    const alloc = ['panorama', 'side-view', 'bungalo-3', 'bungalo-1', 'bungalo-2'].map(id => {
+      const u = UNITS.find(x => x.id === id), n = Math.min(u.cap, rem); rem -= n;
+      return { name: u.name[L], n, cap: u.cap, fillSt: { position: 'absolute', inset: 0, background: '#9A5A2E', transformOrigin: '50% 100%', transform: `scaleY(${n / u.cap})`, transition: `transform .6s ${EASE}` } };
+    });
+    const sendGroup = e => {
+      e.preventDefault();
+      if (!g.name.trim() || !g.phone.trim() || !/\S+@\S+\.\S+/.test(g.email)) return this.setState({ gErr: t.required });
+      this.send('grp', `Групово запитване – ${fmt(g.in)}–${fmt(g.out)}`, { name: g.name, phone: g.phone, email: g.email, arrival: fmt(g.in), departure: fmt(g.out), adults: g.adults, children: g.children, occasion: t.occasions[+g.occasion], message: g.message, lang: L });
+    };
+
+    const lbU = s.lb && UNITS.find(u => u.id === s.lb.u);
+    let tx0 = 0;
+
+    return {
+      t, mobile, desktop: !mobile, menu: s.menu, menuOpen: mobile && s.menu, menuIcon: s.menu ? 'ph-light ph-x' : 'ph-light ph-list',
+      toggleMenu: () => this.setState({ menu: !s.menu }),
+      rootSt: { fontFamily: "'Ysabeau Office', sans-serif", color: '#151B1D', background: '#EEF0EE', minHeight: '100vh', paddingBottom: mobile ? 56 : 0 },
+      navSt: { position: 'fixed', top: 0, left: 0, right: 0, zIndex: 50, height: 72, display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 20, padding: '0 clamp(16px,4vw,40px)', color: ink, background: solid ? 'rgba(238,240,238,.96)' : 'transparent', borderBottom: '1px solid ' + (solid ? 'rgba(52,80,95,.2)' : 'transparent'), transition: 'background .3s, color .3s, border-color .3s' },
+      navItems: t.nav.map((label, i) => ({ label, href: hrefs[i], st: { color: ink, textDecoration: 'none', fontWeight: 600, fontSize: 16, padding: '10px 0', whiteSpace: 'nowrap', borderBottom: s.page === pageOf[i] ? '2px solid #9A5A2E' : '2px solid transparent' } })),
+      menuItems: [...t.nav, t.book].map((label, i) => ({ label, href: i < 4 ? hrefs[i] : '#rezervacija', st: { color: '#EEF0EE', textDecoration: 'none', fontFamily: "'Alegreya', serif", fontWeight: 700, fontSize: 34, padding: '8px 0', animation: `bbFade .5s ${EASE} ${i * 70}ms both` } })),
+      footerLinks: [t.home, ...t.nav, t.book].map((label, i) => ({ label, href: i === 0 ? '#' : i < 5 ? hrefs[i - 1] : '#rezervacija' })),
+      isBg: L === 'bg', isEn: L === 'en', setBg: () => this.setLang('bg'), setEn: () => this.setLang('en'), bgBtnSt: langBtn(L === 'bg'), enBtnSt: langBtn(L === 'en'),
+      contacts, msgContacts: contacts.slice(1),
+      barSt: { position: 'fixed', left: 0, right: 0, bottom: 0, height: 56, zIndex: 45, display: 'flex', background: '#26392F', transform: s.barIn ? 'none' : 'translateY(100%)', transition: `transform .6s ${EASE}` },
+      isHome: home, isKushti: s.page === 'kushti', isSelishte: s.page === 'selishte', isRez: s.page === 'rezervacija', isNaokolo: s.page === 'naokolo', isKontakt: s.page === 'kontakt',
+      showFrame: this.props.verandaFrame ?? true,
+      heroPhotoSt: { position: 'absolute', inset: 0, transform: `translateY(${p * 80}px) scale(${1 + 0.04 * (1 - p)})` },
+      frameSt: { position: 'absolute', inset: 0, pointerEvents: 'none', transformOrigin: '50% 45%', transform: `scale(${1 + 0.8 * p})`, opacity: Math.max(0, 1 - p * 1.5) },
+      heroLines: t.heroLines.map((text, i) => ({ text, st: { display: 'inline-block', animation: `bbRise .9s ${EASE} ${0.5 + i * 0.09}s both` } })),
+      mapRef: this.mapRef, clearHover: () => this.setState({ hover: null }),
+      shoreSt: { fill: 'none', stroke: '#EEF0EE', strokeWidth: 3, strokeDasharray: 1400, strokeDashoffset: s.mapIn || this.reduced ? 0 : 1400, animation: s.mapIn && !this.reduced ? `bbDraw 1.4s ${EASE} both` : 'none' },
+      planGridSt: { display: 'grid', gridTemplateColumns: mobile ? 'minmax(0,1fr)' : 'minmax(0,5fr) minmax(0,7fr)', gap: mobile ? 32 : 56, alignItems: 'start' },
+      buildings, cypresses, act, units,
+      tabs: units.map((u, i) => ({ name: u.name, num: pad(i + 1), guests: u.facts[0].n + ' ' + t.guests, on: act.id === u.id, pick: () => this.setState({ sel: u.id }), st: { width: '100%', display: 'flex', alignItems: 'baseline', gap: 16, background: 'none', border: 'none', padding: '22px 0', font: 'inherit', textAlign: 'left', cursor: 'pointer', color: act.id === u.id ? '#9A5A2E' : '#151B1D', transform: act.id === u.id ? 'translateX(12px)' : 'none', transition: 'color .3s, transform .4s cubic-bezier(.2,.7,.2,1)' } })),
+      amen: t.amen.map((label, i) => ({ label, icon: AMEN_ICONS[i] })),
+      dist: t.dist.map(([label, km]) => ({ label, km })),
+      showReviews: REVIEWS.length > 0, reviews: REVIEWS,
+      weekdays: t.wd,
+      // rezervacija
+      rDone: s.sent === 'rez:ok', rForm: s.sent !== 'rez:ok', rFail: s.sent === 'rez:fail', rErr: s.rErr,
+      steps: t.steps.map((label, i) => ({ n: i + 1, label, st: { fontSize: 15, fontWeight: 600, color: i <= r.step ? '#34505F' : 'rgba(21,27,29,.5)', paddingBottom: 10 } })),
+      progSt: { height: '100%', background: '#9A5A2E', transformOrigin: '0 50%', transform: `scaleX(${(r.step + 1) / 3})`, transition: `transform .7s ${EASE}` },
+      stepSt: { animation: `bbFade .5s ${EASE} both` },
+      step0: r.step === 0, step1: r.step === 1, step2: r.step === 2, canBack: r.step > 0,
+      rBack: () => this.setState({ r: { ...r, step: r.step - 1 }, rErr: null }),
+      rNext, nextLabel: r.step < 2 ? t.next : s.sending === 'rez' ? t.sending : t.submit,
+      rUnits: [...UNITS.map(u => ({ id: u.id, name: u.name[L] })), { id: 'whole', name: t.whole }].map(u => ({ name: u.name, on: r.unit === u.id, st: optBtn(r.unit === u.id), pick: () => this.setR({ unit: u.id, in: null, out: null }) })),
+      rMonths: s.page === 'rezervacija' ? this.months(r.off, r.unit || 'whole', true, L) : [],
+      prevMonth: () => this.setR({ off: Math.max(0, r.off - 1) }), nextMonth: () => this.setR({ off: Math.min(11, r.off + 1) }), noPrev: r.off === 0,
+      rInTxt: fmt(r.in), rOutTxt: fmt(r.out), rNightsTxt: nights ? nights + ' ' + t.nights : '',
+      rSteppers: [stepper(t.adults, r.adults, v => this.setR({ adults: v })), stepper(t.children, r.children, v => this.setR({ children: v }))],
+      rCap: cap, petYes: r.pet, petNo: !r.pet, petYesSt: optBtn(r.pet), petNoSt: optBtn(!r.pet), setPetYes: () => this.setR({ pet: true }), setPetNo: () => this.setR({ pet: false }),
+      rFields: [field(t.name, 'name', 'text', 'name', r, v => this.setR(v)), field(t.phone, 'phone', 'tel', 'tel', r, v => this.setR(v)), field(t.email, 'email', 'email', 'email', r, v => this.setR(v))],
+      rNote: r.note, onRNote: e => this.setR({ note: e.target.value }),
+      summary: [{ k: t.house, v: unitName }, { k: t.dates, v: `${fmt(r.in)} – ${fmt(r.out)}` }, { k: t.nights, v: nights }, { k: t.guestsL, v: `${r.adults} + ${r.children}` }, { k: t.pet, v: r.pet ? t.yes : t.no }],
+      totalTxt: price != null ? (price * nights).toLocaleString(L === 'bg' ? 'bg-BG' : 'en-GB') + ' €' : '[UPISATI] €',
+      rFallback: [{ ...viber }, { label: 'WhatsApp', href: wa(fallbackMsg), icon: 'ph-light ph-whatsapp-logo' }],
+      // grupa
+      gSteppers: [stepper(t.adults, g.adults, v => this.setG({ adults: v })), stepper(t.children, g.children, v => this.setG({ children: v }))],
+      alloc, overflow: rem > 0,
+      gFields: [field(t.name, 'name', 'text', 'name', g, v => this.setG(v)), field(t.phone, 'phone', 'tel', 'tel', g, v => this.setG(v)), field(t.email, 'email', 'email', 'email', g, v => this.setG(v)), field(t.arrival, 'in', 'date', 'off', g, v => this.setG(v)), field(t.departure, 'out', 'date', 'off', g, v => this.setG(v))],
+      gOccasion: g.occasion, onOccasion: e => this.setG({ occasion: e.target.value }), occasions: t.occasions.map((label, i) => ({ label, v: String(i) })),
+      gMessage: g.message, onGMessage: e => this.setG({ message: e.target.value }),
+      sendGroup, gErr: s.gErr, gOk: s.sent === 'grp:ok', gFail: s.sent === 'grp:fail', gBtnLabel: s.sending === 'grp' ? t.sending : t.sendQ,
+      places: t.places.map(([name, text, km]) => ({ name, text, km })),
+      mapLoaded: s.mapLoaded, mapIdle: !s.mapLoaded, loadMap: () => this.setState({ mapLoaded: true }),
+      // lightbox
+      lbOpen: !!lbU, lbSrc: lbU ? P + lbU.imgs[s.lb.i] : '', lbAlt: lbU ? lbU.name[L] + ' ' + (s.lb.i + 1) : '',
+      lbClose: () => this.setState({ lb: null }), stop: e => e.stopPropagation(),
+      lbPrev: e => { e.stopPropagation(); this.lbStep(-1); }, lbNext: e => { e.stopPropagation(); this.lbStep(1); },
+      lbTouchStart: e => { tx0 = e.touches[0].clientX; }, lbTouchEnd: e => { const dx = e.changedTouches[0].clientX - tx0; if (Math.abs(dx) > 40) this.lbStep(dx < 0 ? 1 : -1); },
+    };
+  }
+}
+</script>
+</body>
+</html>
