@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://UPISATI-DOMEN/sitemap.xml
+Sitemap: https://avellagency.github.io/batak-bay-village/sitemap.xml
